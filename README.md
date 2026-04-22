@@ -1,0 +1,1 @@
+Edistynyt tiedonhallintakurssille api toteutettuna fastapilla.
